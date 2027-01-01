@@ -23,3 +23,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; hastame is a *me* whose decreed content is a stipulated-use hand-gesture.
 - **Stands with:** **rasame** — felt-aesthetic-state through any medium; where rasame is the flavor that can arrive through any channel, hastame is the gesture-channel sharpened to a vocabulary.
 - **Kin in the gesture-field:** the **sign-languages** (ASL, BSL) where gesture is language at its primary register, and **mudra** — the contemplative-iconographic hand held still.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
